@@ -9,9 +9,9 @@ export const site = {
   shortDescription: "Full-stack web and AI developer shipping practical, intelligent web products.",
   ogDescription:
     "Full-stack web and AI developer. React, TypeScript, APIs, and practical AI integrations.",
-  email: "samuel.schill@gmail.com",
-  github: "https://github.com/momycani",
-  linkedin: "https://www.linkedin.com/in/samuel-schill",
+  email: "samuelsch002@gmail.com",
+  github: "https://github.com/sstech02",
+  linkedin: "https://www.linkedin.com/in/samuel-schill-017b3826a/",
   themeColor: "#141820",
   url: siteUrl || "",
 } as const;

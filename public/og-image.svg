@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#141820"/>
+  <rect x="80" y="80" width="1040" height="470" rx="32" fill="#1c2030" stroke="#2a3044" stroke-width="2"/>
+  <circle cx="1040" cy="140" r="120" fill="#e04f4f" fill-opacity="0.12"/>
+  <circle cx="200" cy="500" r="90" fill="#8b7cf6" fill-opacity="0.1"/>
+  <text x="120" y="250" font-family="Georgia, serif" font-size="72" font-weight="600" fill="#f0ede8">Samuel Schill</text>
+  <text x="120" y="330" font-family="system-ui, sans-serif" font-size="36" fill="#e04f4f">Full-Stack Web &amp; AI Developer</text>
+  <text x="120" y="420" font-family="system-ui, sans-serif" font-size="28" fill="#9aa3b8">React · TypeScript · APIs · LLM integrations</text>
+</svg>

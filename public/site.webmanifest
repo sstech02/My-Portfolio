@@ -1,0 +1,16 @@
+{
+  "name": "Samuel Schill — Portfolio",
+  "short_name": "Samuel Schill",
+  "description": "Full-stack web and AI developer portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141820",
+  "theme_color": "#141820",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
